@@ -326,6 +326,12 @@ Girls Who Code is on a mission to close the gender gap in technology and to chan
 
 - Topics: Summer Programs
 
+#### [Hanzilla Jobs](https://jobs.hanzilla.co/categories/software-engineering/)
+
+Hanzilla Jobs is a free daily-updated Canadian student and recent-graduate jobs board. It organizes software engineering internships, co-ops, new-grad, junior, and entry-level roles, with related pages for data, finance, engineering, business, sciences, and major Canadian cities.
+
+- Topics: Canada, Internships, Job Board, New Developer, Students
+
 #### [Hackbright Academy](https://hackbrightacademy.com/)
 
 Hackbright's driving mission is to change the ratio in engineering and technology by providing the industry with strong, smart, and talented women. They offer courses, career development, mentorship, and an alumnae network.
